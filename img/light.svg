@@ -1,0 +1,327 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 610" width="1180" height="610">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bg-grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAFBFD" />
+      <stop offset="50%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+
+    <!-- Accent Gradients -->
+    <linearGradient id="green-cyan-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16A34A" />
+      <stop offset="50%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+
+    <linearGradient id="border-grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255, 255, 255, 0.9)" />
+      <stop offset="50%" stop-color="rgba(203, 213, 225, 0.6)" />
+      <stop offset="100%" stop-color="rgba(22, 163, 74, 0.4)" />
+    </linearGradient>
+
+    <linearGradient id="glass-bg-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255, 255, 255, 0.85)" />
+      <stop offset="100%" stop-color="rgba(255, 255, 255, 0.65)" />
+    </linearGradient>
+
+    <linearGradient id="light-sweep-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0)" />
+      <stop offset="50%" stop-color="rgba(255,255,255,0.6)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0)" />
+    </linearGradient>
+
+    <!-- Orb Gradients -->
+    <radialGradient id="orb-glow-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.25" />
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#FAFBFD" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="sphere-glass-light" cx="35%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="rgba(255, 255, 255, 0.8)" />
+      <stop offset="50%" stop-color="rgba(255, 255, 255, 0.2)" />
+      <stop offset="100%" stop-color="rgba(22, 163, 74, 0.15)" />
+    </radialGradient>
+
+    <!-- Grid Pattern -->
+    <pattern id="grid-light" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="rgba(15, 23, 42, 0.035)" stroke-width="1" />
+    </pattern>
+
+    <!-- Filters -->
+    <filter id="blur-xl-light" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="65" />
+    </filter>
+    <filter id="blur-md-light" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="25" />
+    </filter>
+    <filter id="glow-strong-light" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="shadow-card-light" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.08" />
+    </filter>
+
+    <!-- Typing Clip Paths -->
+    <clipPath id="clip-role-1-light">
+      <rect x="110" y="270" width="0" height="40">
+        <animate attributeName="width" values="0;230;230;0;0" keyTimes="0;0.1;0.25;0.283;1" dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <clipPath id="clip-role-2-light">
+      <rect x="110" y="270" width="0" height="40">
+        <animate attributeName="width" values="0;0;290;290;0;0" keyTimes="0;0.333;0.433;0.583;0.616;1" dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <clipPath id="clip-role-3-light">
+      <rect x="110" y="270" width="0" height="40">
+        <animate attributeName="width" values="0;0;290;290;0;0" keyTimes="0;0.666;0.766;0.916;0.95;1" dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .font-main { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace; }
+    
+    /* Interactive Glass Pill Styling */
+    .pill-light {
+      cursor: pointer;
+      transform-box: fill-box;
+      transform-origin: center;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), filter 0.35s ease;
+    }
+    .pill-light:hover {
+      transform: translateY(-5px) scale(1.04);
+      filter: drop-shadow(0 12px 20px rgba(22, 163, 74, 0.2));
+    }
+    .pill-light:hover .pill-box-light {
+      stroke: #16A34A;
+      stroke-width: 1.5;
+      fill: rgba(22, 163, 74, 0.1);
+    }
+    .pill-light:hover .pill-text-light {
+      fill: #0F172A;
+    }
+    .pill-box-light {
+      transition: all 0.35s ease;
+    }
+    .pill-text-light {
+      transition: fill 0.35s ease;
+    }
+  </style>
+
+  <!-- Canvas Background -->
+  <rect width="1180" height="610" rx="32" fill="url(#bg-grad-light)" />
+  <rect width="1180" height="610" rx="32" fill="url(#grid-light)" />
+  <rect x="1" y="1" width="1178" height="608" rx="31" fill="none" stroke="rgba(255, 255, 255, 0.8)" stroke-width="1.5" />
+
+  <!-- Animated Scanline / Light Sweep -->
+  <rect x="-300" y="0" width="180" height="610" fill="url(#light-sweep-light)" transform="skewX(-25)">
+    <animate attributeName="x" from="-300" to="1500" dur="10s" repeatCount="indefinite" begin="1s" />
+  </rect>
+
+  <!-- ==================== RIGHT SIDE: GLOWING ORB ACCENT ==================== -->
+  <g transform="translate(0, 0)">
+    <!-- Deep Background Blur -->
+    <circle cx="920" cy="270" r="230" fill="url(#orb-glow-light)" filter="url(#blur-xl-light)">
+      <animate attributeName="r" values="220;240;220" dur="8s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Mesh Gradient Animated Layers -->
+    <circle cx="890" cy="240" r="130" fill="#22C55E" filter="url(#blur-md-light)" opacity="0.45">
+      <animate attributeName="cx" values="890;940;890" dur="9s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="240;290;240" dur="7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="950" cy="290" r="120" fill="#0EA5E9" filter="url(#blur-md-light)" opacity="0.4">
+      <animate attributeName="cx" values="950;900;950" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="290;240;290" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="920" cy="270" r="100" fill="#8B5CF6" filter="url(#blur-md-light)" opacity="0.3">
+      <animate attributeName="r" values="90;115;90" dur="6s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Sharp Glass Sphere Overlay -->
+    <circle cx="920" cy="270" r="145" fill="url(#sphere-glass-light)" stroke="url(#border-grad-light)" stroke-width="1.5" filter="url(#shadow-card-light)" />
+
+    <!-- Orbiting Concentric Rings -->
+    <circle cx="920" cy="270" r="185" fill="none" stroke="url(#green-cyan-light)" stroke-width="1.2" stroke-dasharray="12 18" opacity="0.4">
+      <animateTransform attributeName="transform" type="rotate" from="0 920 270" to="360 920 270" dur="45s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="920" cy="270" r="225" fill="none" stroke="rgba(2, 132, 199, 0.3)" stroke-width="1" stroke-dasharray="4 24" opacity="0.35">
+      <animateTransform attributeName="transform" type="rotate" from="360 920 270" to="0 920 270" dur="60s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Floating Orbiting Particles -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 920 270" to="360 920 270" dur="20s" repeatCount="indefinite" />
+      <circle cx="920" cy="85" r="4.5" fill="#16A34A" filter="url(#glow-strong-light)" />
+      <circle cx="920" cy="455" r="3" fill="#0284C7" filter="url(#glow-strong-light)" />
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360 920 270" to="0 920 270" dur="30s" repeatCount="indefinite" />
+      <circle cx="735" cy="270" r="3.5" fill="#7C3AED" filter="url(#glow-strong-light)" />
+      <circle cx="1105" cy="270" r="4" fill="#059669" filter="url(#glow-strong-light)" />
+    </g>
+  </g>
+
+  <!-- Top Arc Browser Window Bar -->
+  <g transform="translate(60, 42)" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.05s" fill="freeze" />
+    <circle cx="0" cy="0" r="6" fill="#FF5F56" />
+    <circle cx="20" cy="0" r="6" fill="#FFBD2E" />
+    <circle cx="40" cy="0" r="6" fill="#27C93F" />
+    
+    <!-- Status Badge -->
+    <rect x="70" y="-12" width="225" height="24" rx="12" fill="rgba(255, 255, 255, 0.8)" stroke="rgba(203, 213, 225, 0.8)" stroke-width="1" filter="url(#shadow-card-light)" />
+    <circle cx="86" cy="0" r="4" fill="#16A34A" filter="url(#glow-strong-light)">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="100" y="4" class="font-main" font-size="11.5" font-weight="600" fill="#334155" letter-spacing="0.3px">AVAILABLE FOR NEW PROJECTS</text>
+  </g>
+
+  <!-- ==================== LEFT SIDE: STAGGERED REVEAL CONTENT ==================== -->
+  
+  <!-- 1. Large Greeting -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.15s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" />
+    <animateTransform attributeName="transform" type="translate" from="0 20" to="0 0" dur="0.8s" begin="0.15s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" />
+    <text x="60" y="135" class="font-main" font-size="56" font-weight="800" fill="#0F172A" letter-spacing="-1.5px">
+      Hi, my name is <tspan fill="url(#green-cyan-light)">Vlad</tspan>
+    </text>
+  </g>
+
+  <!-- 2. Short Bio -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.35s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" />
+    <animateTransform attributeName="transform" type="translate" from="0 20" to="0 0" dur="0.8s" begin="0.35s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" />
+    <text class="font-main" font-size="16.5" font-weight="400" fill="#475569" letter-spacing="-0.1px">
+      <tspan x="60" y="185">Full-stack developer equally comfortable in enterprise and startup environments.</tspan>
+      <tspan x="60" y="213">I don't just write code to spec — digging into the product, optimizing where others</tspan>
+      <tspan x="60" y="241">just execute, and adapting to new stacks fast without sacrificing quality.</tspan>
+    </text>
+  </g>
+
+  <!-- 3. Animated Typing Terminal Box -->
+  <g opacity="0" filter="url(#shadow-card-light)">
+    <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.55s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" />
+    <animateTransform attributeName="transform" type="translate" from="0 20" to="0 0" dur="0.8s" begin="0.55s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" />
+    
+    <rect x="60" y="270" width="580" height="54" rx="16" fill="url(#glass-bg-light)" stroke="url(#border-grad-light)" stroke-width="1.5" />
+    
+    <!-- Terminal Prompt Icon -->
+    <text x="82" y="303" class="font-mono" font-size="18" font-weight="700" fill="#16A34A">>&gt;_</text>
+    
+    <!-- Role 1: Full Stack Developer -->
+    <g clip-path="url(#clip-role-1-light)">
+      <text x="115" y="303" class="font-mono" font-size="17" font-weight="600" fill="#0F172A">Full Stack Developer</text>
+    </g>
+
+    <!-- Role 2: Node.js / NestJS Developer -->
+    <g clip-path="url(#clip-role-2-light)">
+      <text x="115" y="303" class="font-mono" font-size="17" font-weight="600" fill="#0284C7">Node.js / NestJS Developer</text>
+    </g>
+
+    <!-- Role 3: Frontend Developer (React) -->
+    <g clip-path="url(#clip-role-3-light)">
+      <text x="115" y="303" class="font-mono" font-size="17" font-weight="600" fill="#7C3AED">Frontend Developer (React)</text>
+    </g>
+
+    <!-- Blinking & Sliding Cursor -->
+    <rect y="285" width="3" height="24" rx="1.5" fill="#16A34A">
+      <animate attributeName="x" values="115;320;320;115;115;385;385;115;115;385;385;115;115" keyTimes="0;0.1;0.25;0.283;0.333;0.433;0.583;0.616;0.666;0.766;0.916;0.95;1" dur="12s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0;1;0;1" dur="0.8s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- 4. Bottom Section: Flowing Skills & Focus Domains -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.75s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" />
+    <animateTransform attributeName="transform" type="translate" from="0 20" to="0 0" dur="0.8s" begin="0.75s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" />
+
+    <!-- Technical Arsenal Header -->
+    <text x="60" y="365" class="font-main" font-size="12" font-weight="700" fill="#64748B" letter-spacing="1.5px">TECHNICAL ARSENAL</text>
+
+    <!-- Skills Row -->
+    <g transform="translate(0, 380)">
+      <!-- TypeScript -->
+      <g class="pill-light" transform="translate(60, 0)">
+        <rect class="pill-box-light" width="118" height="38" rx="10" fill="url(#glass-bg-light)" stroke="rgba(203,213,225,0.8)" stroke-width="1" filter="url(#shadow-card-light)" />
+        <circle cx="18" cy="19" r="3.5" fill="#3178C6" />
+        <text class="pill-text-light font-main" x="32" y="24" font-size="13.5" font-weight="600" fill="#334155">TypeScript</text>
+      </g>
+      <!-- Next.js -->
+      <g class="pill-light" transform="translate(188, 0)">
+        <rect class="pill-box-light" width="96" height="38" rx="10" fill="url(#glass-bg-light)" stroke="rgba(203,213,225,0.8)" stroke-width="1" filter="url(#shadow-card-light)" />
+        <circle cx="18" cy="19" r="3.5" fill="#0F172A" />
+        <text class="pill-text-light font-main" x="32" y="24" font-size="13.5" font-weight="600" fill="#334155">Next.js</text>
+      </g>
+      <!-- NestJS -->
+      <g class="pill-light" transform="translate(294, 0)">
+        <rect class="pill-box-light" width="94" height="38" rx="10" fill="url(#glass-bg-light)" stroke="rgba(203,213,225,0.8)" stroke-width="1" filter="url(#shadow-card-light)" />
+        <circle cx="18" cy="19" r="3.5" fill="#EA2845" />
+        <text class="pill-text-light font-main" x="32" y="24" font-size="13.5" font-weight="600" fill="#334155">NestJS</text>
+      </g>
+      <!-- PostgreSQL -->
+      <g class="pill-light" transform="translate(398, 0)">
+        <rect class="pill-box-light" width="124" height="38" rx="10" fill="url(#glass-bg-light)" stroke="rgba(203,213,225,0.8)" stroke-width="1" filter="url(#shadow-card-light)" />
+        <circle cx="18" cy="19" r="3.5" fill="#4169E1" />
+        <text class="pill-text-light font-main" x="32" y="24" font-size="13.5" font-weight="600" fill="#334155">PostgreSQL</text>
+      </g>
+      <!-- Prisma -->
+      <g class="pill-light" transform="translate(532, 0)">
+        <rect class="pill-box-light" width="92" height="38" rx="10" fill="url(#glass-bg-light)" stroke="rgba(203,213,225,0.8)" stroke-width="1" filter="url(#shadow-card-light)" />
+        <circle cx="18" cy="19" r="3.5" fill="#10B981" />
+        <text class="pill-text-light font-main" x="32" y="24" font-size="13.5" font-weight="600" fill="#334155">Prisma</text>
+      </g>
+      <!-- React -->
+      <g class="pill-light" transform="translate(634, 0)">
+        <rect class="pill-box-light" width="88" height="38" rx="10" fill="url(#glass-bg-light)" stroke="rgba(203,213,225,0.8)" stroke-width="1" filter="url(#shadow-card-light)" />
+        <circle cx="18" cy="19" r="3.5" fill="#0284C7" />
+        <text class="pill-text-light font-main" x="32" y="24" font-size="13.5" font-weight="600" fill="#334155">React</text>
+      </g>
+      <!-- SQL -->
+      <g class="pill-light" transform="translate(732, 0)">
+        <rect class="pill-box-light" width="76" height="38" rx="10" fill="url(#glass-bg-light)" stroke="rgba(203,213,225,0.8)" stroke-width="1" filter="url(#shadow-card-light)" />
+        <circle cx="18" cy="19" r="3.5" fill="#0EA5E9" />
+        <text class="pill-text-light font-main" x="32" y="24" font-size="13.5" font-weight="600" fill="#334155">SQL</text>
+      </g>
+      <!-- AI -->
+      <g class="pill-light" transform="translate(818, 0)">
+        <rect class="pill-box-light" width="66" height="38" rx="10" fill="url(#glass-bg-light)" stroke="rgba(203,213,225,0.8)" stroke-width="1" filter="url(#shadow-card-light)" />
+        <circle cx="18" cy="19" r="3.5" fill="#7C3AED" />
+        <text class="pill-text-light font-main" x="32" y="24" font-size="13.5" font-weight="600" fill="#334155">AI</text>
+      </g>
+    </g>
+
+    <!-- Domain Expertise Header -->
+    <text x="60" y="460" class="font-main" font-size="12" font-weight="700" fill="#64748B" letter-spacing="1.5px">DOMAIN EXPERTISE</text>
+
+    <!-- Domains Row -->
+    <g transform="translate(0, 475)">
+      <!-- SaaS -->
+      <g class="pill-light" transform="translate(60, 0)">
+        <rect class="pill-box-light" width="86" height="38" rx="10" fill="url(#glass-bg-light)" stroke="rgba(203,213,225,0.8)" stroke-width="1" filter="url(#shadow-card-light)" />
+        <circle cx="18" cy="19" r="3.5" fill="#16A34A" />
+        <text class="pill-text-light font-main" x="32" y="24" font-size="13.5" font-weight="600" fill="#334155">SaaS</text>
+      </g>
+      <!-- E-commerce -->
+      <g class="pill-light" transform="translate(156, 0)">
+        <rect class="pill-box-light" width="128" height="38" rx="10" fill="url(#glass-bg-light)" stroke="rgba(203,213,225,0.8)" stroke-width="1" filter="url(#shadow-card-light)" />
+        <circle cx="18" cy="19" r="3.5" fill="#0284C7" />
+        <text class="pill-text-light font-main" x="32" y="24" font-size="13.5" font-weight="600" fill="#334155">E-commerce</text>
+      </g>
+      <!-- Telecom / Manufacturing -->
+      <g class="pill-light" transform="translate(294, 0)">
+        <rect class="pill-box-light" width="224" height="38" rx="10" fill="url(#glass-bg-light)" stroke="rgba(203,213,225,0.8)" stroke-width="1" filter="url(#shadow-card-light)" />
+        <circle cx="18" cy="19" r="3.5" fill="#7C3AED" />
+        <text class="pill-text-light font-main" x="32" y="24" font-size="13.5" font-weight="600" fill="#334155">Telecom / Manufacturing</text>
+      </g>
+    </g>
+  </g>
+</svg>
